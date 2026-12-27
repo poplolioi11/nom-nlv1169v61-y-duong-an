@@ -1,0 +1,83 @@
+{
+  "title": "海上醫宗心領卷六十一・醫陽案",
+  "series": "10.5281/zenodo.24405392",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24405468",
+  "source_zip_sha256": "7d143a68d531945d7100a7d99fde031fa760372bb714eb9581e967ef5ab0c96f",
+  "source_document_sha256": "69537c0f153926166f586df106910fb6ec092be369c1196f35d32128de452041",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "8e02a2e8e30f4ae50cfebbe9636a25ef22a8f6afbc64926a236cdf9e5a452c07",
+      "page": 12,
+      "unit": "left/5",
+      "position": {
+        "old": [
+          7,
+          8
+        ],
+        "new": [
+          7,
+          8
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "必",
+      "after": "欲",
+      "alternative": null,
+      "evidence": "氣與隨之間，左下有口，右件向下分叉，谷、欠分立可辨。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "ae487ea1c99d4a548dd16f719031ead4070a78678584b09b4f911e3e58b6c450",
+      "page": 30,
+      "unit": "left/5",
+      "position": {
+        "old": [
+          9,
+          10
+        ],
+        "new": [
+          9,
+          10
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "相",
+      "after": "相",
+      "alternative": "樑？",
+      "evidence": "木旁右下另有木，確非目形，右上數筆擠合，不能確指樑。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "ae487ea1c99d4a548dd16f719031ead4070a78678584b09b4f911e3e58b6c450",
+      "page": 30,
+      "unit": "left/6",
+      "position": {
+        "old": [
+          5,
+          6
+        ],
+        "new": [
+          5,
+          6
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "棵",
+      "after": "棵",
+      "alternative": "樑？",
+      "evidence": "與懸下字右件同形，木上未見完整田，梁的上半仍難拆辨。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

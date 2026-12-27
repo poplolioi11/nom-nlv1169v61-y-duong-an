@@ -1,0 +1,17 @@
+{
+  "title": "海上醫宗心領卷六十一・醫陽案",
+  "series": "10.5281/zenodo.24405392",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24405468",
+  "source_zip_sha256": "7d143a68d531945d7100a7d99fde031fa760372bb714eb9581e967ef5ab0c96f",
+  "source_document_sha256": "69537c0f153926166f586df106910fb6ec092be369c1196f35d32128de452041",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 2,
+  "units": 951,
+  "pages": 52,
+  "characters": 17671
+}

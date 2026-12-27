@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "海上醫宗心領卷六十一・醫陽案(1885 年北寧刊本,越南國家圖書館 R.1169) / Hải Thượng y tông tâm lĩnh, quyển 61: Y dương án [Case records of favorable outcomes]: Transcription Dataset"
+version: "0.2.1"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24405392"
